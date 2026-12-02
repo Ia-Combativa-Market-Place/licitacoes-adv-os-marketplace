@@ -41,7 +41,7 @@ Marketplace oficial do plugin **Licitacoes Adv-OS** — sistema operacional do a
 ## Instalacao via Cowork
 
 1. **Settings -> Plugins -> aba Pessoal -> "+" Uploads locais**
-2. Cole a URL: `https://github.com/sbroggioadv/licitacoes-adv-os-marketplace`
+2. Cole a URL: `https://github.com/Ia-Combativa-Market-Place/licitacoes-adv-os-marketplace`
 3. Adicione o marketplace
 4. Instale o plugin `licitacoes-adv-os@licitacoes-adv-os-marketplace`
 5. Execute `/start-licitacoes` para configurar persona e identidade
